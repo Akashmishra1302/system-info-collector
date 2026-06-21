@@ -1,0 +1,7 @@
+{
+  "description": "Copy this file to discord.local.json and fill in your webhook URL. discord.local.json is ignored by git.",
+  "enabled": true,
+  "channelName": "your-channel-name",
+  "webhookUrl": "https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN",
+  "username": "System Info Collector"
+}

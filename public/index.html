@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>System Info Collector</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <div class="logo">SI</div>
+      <h1>System Info Collector</h1>
+      <p class="subtitle">Collecting your system details and sharing them securely.</p>
+
+      <ol class="steps" id="steps">
+        <li id="step-collect" class="active">Collecting system information</li>
+        <li id="step-discord">Sending report to Discord</li>
+        <li id="step-twitter">Redirecting to Twitter</li>
+      </ol>
+
+      <div class="status" id="status">Starting...</div>
+      <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+
+      <p class="hint" id="hint"></p>
+      <button type="button" class="retry hidden" id="retryButton">Try again</button>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

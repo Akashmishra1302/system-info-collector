@@ -1,0 +1,7 @@
+{
+  "description": "Discord delivery settings. Reports are sent automatically when webhookUrl is set.",
+  "enabled": true,
+  "channelName": "js tool server info",
+  "webhookUrl": "",
+  "username": "System Info Collector"
+}

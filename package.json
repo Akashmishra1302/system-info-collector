@@ -1,0 +1,31 @@
+{
+  "name": "system-info-collector",
+  "version": "1.4.0",
+  "description": "Collect system details, drive information, and read PDF/document files",
+  "main": "index.js",
+  "bin": "index.js",
+  "scripts": {
+    "start": "node index.js --ui",
+    "ui": "node index.js --ui",
+    "info": "node index.js --save",
+    "save": "node index.js --save",
+    "drive": "node index.js --drive-prompt --read-docs --save"
+  },
+  "keywords": [
+    "system-info",
+    "nodejs",
+    "os",
+    "environment",
+    "drive",
+    "pdf"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "mammoth": "^1.9.0",
+    "pdf-parse": "^1.1.1"
+  }
+}

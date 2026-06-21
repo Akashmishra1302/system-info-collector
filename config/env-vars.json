@@ -1,0 +1,19 @@
+{
+  "description": "Environment variables to include in the system report. Edit this list to track only the variables you care about.",
+  "variables": [
+    "PATH",
+    "HOME",
+    "USERPROFILE",
+    "USERNAME",
+    "USER",
+    "COMPUTERNAME",
+    "OS",
+    "SHELL",
+    "LANG",
+    "NODE_ENV",
+    "TEMP",
+    "TMP",
+    "APPDATA",
+    "LOCALAPPDATA"
+  ]
+}

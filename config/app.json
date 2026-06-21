@@ -1,0 +1,6 @@
+{
+  "description": "Web UI settings for the system info collector.",
+  "uiPort": 3847,
+  "autoOpenBrowser": true,
+  "twitterRedirectUrl": "https://x.com"
+}
